@@ -16,26 +16,31 @@
 @plugin "daisyui/theme" {
   name: "light";
 
-  --color-primary: #93bbfb;
-  --color-primary-content: #212638;
-  --color-secondary: #dae8ff;
-  --color-secondary-content: #212638;
-  --color-accent: #93bbfb;
-  --color-accent-content: #212638;
-  --color-neutral: #212638;
-  --color-neutral-content: #ffffff;
-  --color-base-100: #ffffff;
-  --color-base-200: #f4f8ff;
-  --color-base-300: #dae8ff;
-  --color-base-content: #212638;
-  --color-info: #93bbfb;
-  --color-success: #34eeb6;
-  --color-warning: #ffcf72;
-  --color-error: #ff8863;
+  /* Тёплая светлая тема: кремовый фон, оранжевый и терракотовый акценты */
+  --color-primary: #e07a3f;
+  --color-primary-content: #ffffff;
+  --color-secondary: #f6d9b8;
+  --color-secondary-content: #3b2a1f;
+  --color-accent: #c2593a;
+  --color-accent-content: #ffffff;
+  --color-neutral: #4a3426;
+  --color-neutral-content: #fff8ef;
+  --color-base-100: #fffaf3;
+  --color-base-200: #fbefdf;
+  --color-base-300: #f1dcc3;
+  --color-base-content: #3b2a1f;
+  --color-info: #f2b45c;
+  --color-info-content: #3b2a1f;
+  --color-success: #6a9f4f;
+  --color-success-content: #ffffff;
+  --color-warning: #f2c14e;
+  --color-warning-content: #3b2a1f;
+  --color-error: #d65745;
+  --color-error-content: #ffffff;
 
-  --radius-field: 0rem;
-  --radius-box: 0rem;
-  --radius-selector: 0rem;
+  --radius-field: 0.6rem;
+  --radius-box: 1rem;
+  --radius-selector: 0.6rem;
 
   --tt-tailw: 6px;
 }
@@ -43,26 +48,31 @@
 @plugin "daisyui/theme" {
   name: "dark";
 
-  --color-primary: #212638;
-  --color-primary-content: #f9fbff;
-  --color-secondary: #323f61;
-  --color-secondary-content: #f9fbff;
-  --color-accent: #4969a6;
-  --color-accent-content: #f9fbff;
-  --color-neutral: #f9fbff;
-  --color-neutral-content: #385183;
-  --color-base-100: #385183;
-  --color-base-200: #2a3655;
-  --color-base-300: #212638;
-  --color-base-content: #f9fbff;
-  --color-info: #385183;
-  --color-success: #34eeb6;
-  --color-warning: #ffcf72;
-  --color-error: #ff8863;
+  /* Тёплая тёмная тема: шоколадный фон, те же оранжевые акценты */
+  --color-primary: #e8894a;
+  --color-primary-content: #2a1d16;
+  --color-secondary: #5a4033;
+  --color-secondary-content: #fbefe2;
+  --color-accent: #d46a48;
+  --color-accent-content: #2a1d16;
+  --color-neutral: #fbefe2;
+  --color-neutral-content: #3a2a22;
+  --color-base-100: #3a2a22;
+  --color-base-200: #2b1f19;
+  --color-base-300: #4a362b;
+  --color-base-content: #fbefe2;
+  --color-info: #d99a45;
+  --color-info-content: #2a1d16;
+  --color-success: #86b96b;
+  --color-success-content: #1f2a17;
+  --color-warning: #f2c14e;
+  --color-warning-content: #2a1d16;
+  --color-error: #e06a56;
+  --color-error-content: #2a1d16;
 
-  --radius-field: 0rem;
-  --radius-box: 0rem;
-  --radius-selector: 0rem;
+  --radius-field: 0.6rem;
+  --radius-box: 1rem;
+  --radius-selector: 0.6rem;
 
   --tt-tailw: 6px;
   --tt-bg: var(--color-primary);
